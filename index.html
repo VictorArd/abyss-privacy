@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABYSS — Politique de confidentialité</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+    background: #050510;
+    color: #b0b8c8;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  .bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(ellipse at 50% 20%, rgba(0,180,220,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 80%, rgba(100,50,200,0.05) 0%, transparent 50%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .container {
+    position: relative; z-index: 1;
+    max-width: 640px; margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  .logo {
+    text-align: center; margin-bottom: 40px;
+  }
+  .logo .glow {
+    width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 16px;
+    background: radial-gradient(circle, rgba(0,220,255,0.3) 0%, rgba(0,220,255,0) 70%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo .dot {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,230,255,0.9), rgba(0,150,200,0.6));
+    box-shadow: 0 0 20px rgba(0,220,255,0.5), 0 0 40px rgba(0,220,255,0.2);
+  }
+  .logo h1 {
+    font-size: 28px; font-weight: 900; letter-spacing: 4px;
+    background: linear-gradient(180deg, #fff 0%, rgba(0,220,255,0.8) 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .logo .sub {
+    font-size: 13px; color: rgba(0,220,255,0.5); margin-top: 4px;
+    font-weight: 500;
+  }
+
+  .badge {
+    display: inline-block; padding: 6px 16px; border-radius: 20px;
+    background: rgba(0,220,255,0.08); border: 1px solid rgba(0,220,255,0.15);
+    color: #00dcff; font-size: 12px; font-weight: 700; letter-spacing: 0.5px;
+    margin-bottom: 32px;
+  }
+
+  h2 {
+    font-size: 18px; font-weight: 700; color: #fff;
+    margin: 36px 0 12px; padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  p { margin-bottom: 14px; font-size: 14px; }
+
+  .highlight {
+    background: rgba(0,220,255,0.06); border-left: 3px solid rgba(0,220,255,0.4);
+    padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 20px 0;
+    font-size: 14px; color: #d0d8e8;
+  }
+  .highlight strong { color: #00dcff; }
+
+  .card {
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px; padding: 20px; margin: 16px 0;
+  }
+  .card .icon { font-size: 24px; margin-bottom: 8px; }
+  .card h3 { font-size: 15px; color: #fff; font-weight: 600; margin-bottom: 6px; }
+  .card p { margin-bottom: 0; font-size: 13px; color: #8890a0; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
+
+  a { color: #00dcff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .footer {
+    margin-top: 48px; padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    text-align: center; font-size: 12px; color: #556;
+  }
+
+  .update {
+    font-size: 12px; color: #556; margin-bottom: 24px;
+  }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="container">
+
+  <div class="logo">
+    <div class="glow"><div class="dot"></div></div>
+    <h1>ABYSS</h1>
+    <div class="sub">Plonge dans la lumière</div>
+  </div>
+
+  <center><span class="badge">Politique de confidentialité</span></center>
+  <p class="update">Dernière mise à jour : 28 mai 2026</p>
+
+  <div class="highlight">
+    <strong>En résumé :</strong> ABYSS ne collecte, ne stocke et ne transmet aucune donnée personnelle. Votre progression est sauvegardée uniquement sur votre appareil.
+  </div>
+
+  <h2>Données collectées</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🔒</div>
+      <h3>Données personnelles</h3>
+      <p>Aucune. Pas de compte, pas d'email, pas de tracking.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>Données techniques</h3>
+      <p>Aucune. Pas d'analytics, pas de crash reporting.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3>Connexion réseau</h3>
+      <p>Aucune requête réseau sauf pour les achats intégrés (Apple).</p>
+    </div>
+    <div class="card">
+      <div class="icon">💾</div>
+      <h3>Sauvegarde</h3>
+      <p>Stockée localement sur votre appareil uniquement.</p>
+    </div>
+  </div>
+
+  <h2>Achats intégrés</h2>
+  <p>ABYSS propose un achat intégré optionnel ("Abysses Premium") traité exclusivement par Apple via StoreKit. Nous n'avons accès à aucune information de paiement, de transaction ou de compte.</p>
+
+  <h2>Publicités</h2>
+  <p>L'application peut afficher des publicités récompensées optionnelles. Ces publicités sont fournies par des réseaux publicitaires tiers qui peuvent collecter des données anonymisées conformément à leurs propres politiques. Vous pouvez supprimer toutes les publicités en achetant Abysses Premium.</p>
+
+  <h2>Notifications</h2>
+  <p>ABYSS peut envoyer des notifications locales pour vous rappeler de récupérer vos gains hors-ligne. Ces notifications sont générées et stockées localement — aucune donnée n'est transmise à un serveur. Vous pouvez les désactiver dans les réglages de votre appareil.</p>
+
+  <h2>Enfants et vie privée</h2>
+  <p>ABYSS est classée 4+ et ne collecte aucune donnée, y compris celle des enfants de moins de 13 ans. L'application est conforme au RGPD (UE), au COPPA (US) et à la loi californienne CCPA.</p>
+
+  <h2>Vos droits</h2>
+  <p>Puisque nous ne collectons aucune donnée, il n'y a rien à consulter, modifier ou supprimer. Votre sauvegarde de jeu peut être effacée à tout moment depuis les réglages de l'application.</p>
+
+  <h2>Modifications</h2>
+  <p>Cette politique de confidentialité peut être mise à jour occasionnellement. Les changements seront publiés sur cette page avec la date de mise à jour.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question concernant cette politique de confidentialité :</p>
+  <p><a href="mailto:victor.airiaud@outlook.fr">victor.airiaud@outlook.fr</a></p>
+
+  <div class="footer">
+    <p>© 2026 ABYSS. Tous droits réservés.</p>
+  </div>
+
+</div>
+</body>
+</html>
